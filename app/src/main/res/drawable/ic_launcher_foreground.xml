@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer Ring / Glow -->
+    <path
+        android:fillColor="#33FF5722"
+        android:pathData="M54,14A40,40 0 1,0 94,54 40,40 0 0,0 54,14Z" />
+
+    <!-- Main EV3 Brick Shape -->
+    <path
+        android:fillColor="#EEEEEE"
+        android:pathData="M34,24h40c2.2,0 4,1.8 4,4v52c0,2.2 -1.8,4 -4,4H34c-2.2,0 -4,-1.8 -4,-4V28C30,25.8 31.8,24 34,24z" />
+
+    <!-- EV3 Screen Area -->
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M36,30h36v20H36z" />
+
+    <!-- Center Button (Red) -->
+    <path
+        android:fillColor="#F44336"
+        android:pathData="M54,64m-6,0a6,6 0 1,0 12,0 6,6 0 1,0 -12,0" />
+
+    <!-- Directional Buttons -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M54,52l4,6h-8z M54,76l4,-6h-8z M42,64l6,-4v8z M66,64l-6,-4v8z" />
+
+    <!-- Bluetooth Icon Overlay (Top Right) -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M78,28l4,4l-3,3l3,3l-4,4V28z M79,31.5v5.5l1.5,-1.5L79,31.5z" />
+
+</vector>
